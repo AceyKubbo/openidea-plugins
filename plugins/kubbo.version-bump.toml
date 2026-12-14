@@ -1,0 +1,6 @@
+repository = "https://github.com/AceyKubbo/openidea-version-update"
+
+[[versions]]
+version = "0.6.0"
+package = "https://github.com/AceyKubbo/openidea-version-update/releases/download/v0.6.0/kubbo.version-bump-0.6.0.oiplugin"
+sha256 = "30c8fbbe686c9e25566d49e58e20150ffa14a0171e8ddce03bbacc72d8968322"
